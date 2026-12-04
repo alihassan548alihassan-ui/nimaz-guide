@@ -1,4 +1,4 @@
-lname: Build Nimaz Guide APK
+name: Build Nimaz Guide APK
 
 on:
   push:
