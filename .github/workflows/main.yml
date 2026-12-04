@@ -23,6 +23,10 @@ jobs:
             cp -rn _unpacked/* .
           fi
 
+      - name: Fix Kotlin Dependency Conflict
+        run: |
+          python3 -c 'p="app/build.gradle.kts"; s=open(p).read().replace("dependencies {", "dependencies {\n    implementation(platform(\"org.jetbrains.kotlin:kotlin-bom:1.8.22\"))"); open(p,"w").write(s)'
+
       - name: Set up JDK 17
         uses: actions/setup-java@v4
         with:
@@ -40,3 +44,4 @@ jobs:
         with:
           name: NimazGuide-v1.0-APK
           path: app/build/outputs/apk/debug/app-debug.apk
+          
