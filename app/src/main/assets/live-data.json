@@ -1,0 +1,99 @@
+
+  "version": 1,
+  "posts": [
+    {
+      "id": "post-1",
+      "tag": "Jummah Special",
+      "date": "Friday Reminder",
+      "title": "Virtue of Surah Al-Kahf on Friday (جمعہ کے دن سورہ کہف کی فضیلت)",
+      "arabic": "مَنْ قَرَأَ سُورَةَ الْكَهْفِ فِي يَوْمِ الْجُمُعَةِ أَضَاءَ لَهُ مِنَ النُّورِ مَا بَيْنَ الْجُمُعَتَيْنِ",
+      "ur": "رسول اللہ ﷺ نے فرمایا: جو شخص جمعہ کے دن سورہ کہف کی تلاوت کرے گا، اس کے لیے دو جمعوں کے درمیان ایک خاص نور روشن کر دیا جائے گا۔ (مستدرک حاکم)",
+      "roman": "Rasoolullah ﷺ ne farmaya: Jo shakhs Jummah ke din Surah Al-Kahf ki tilawat karega, us ke liye do Jummon ke darmiyan ek khaas noor roshan kar diya jayega.",
+      "en": "The Messenger of Allah ﷺ said: Whoever recites Surah Al-Kahf on Friday will have a light shining for him between the two Fridays. (Al-Mustadrak)",
+      "image": "",
+      "link": "",
+      "linkText": ""
+    },
+    {
+      "id": "post-2",
+      "tag": "Daily Hadith",
+      "date": "Hadith-e-Nabawi ﷺ",
+      "title": "Five Daily Prayers Wash Away Sins (پانچ نمازوں کی مثال)",
+      "arabic": "الصَّلَوَاتُ الْخَمْسُ وَالْجُمُعَةُ إِلَى الْجُمُعَةِ كَفَّارَةٌ لِمَا بَيْنَهُنَّ مَا لَمْ تُغْشَ الْكَبَائِرُ",
+      "ur": "نبی کریم ﷺ نے فرمایا: پانچوں نمازیں اور ایک جمعہ دوسرے جمعہ تک ان گناہوں کا کفارہ بن جاتے ہیں جو ان کے درمیان سرزد ہوں، بشرطیکہ کبیرہ گناہوں سے بچا جائے۔ (صحیح مسلم)",
+      "roman": "Nabi Kareem ﷺ ne farmaya: Paanchon namazein aur ek Jummah doosre Jummah tak un gunahon ka kaffarah ban jate hain jo un ke darmiyan hon, jab tak kabeerah gunahon se bacha jaye. (Sahih Muslim)",
+      "en": "The Prophet ﷺ said: The five daily prayers and from one Friday prayer to the next are an expiation for whatever sins come in between, so long as one does not commit major sins. (Sahih Muslim)",
+      "image": "",
+      "link": "",
+      "linkText": ""
+    },
+    {
+      "id": "post-3",
+      "tag": "Masnoon Dua",
+      "date": "Morning & Evening",
+      "title": "Dua for Complete Protection (ہر نقصان سے حفاظت کی مسنون دعا)",
+      "arabic": "بِسْمِ اللّٰهِ الَّذِيْ لَا يَضُرُّ مَعَ اسْمِهٖ شَيْءٌ فِي الْاَرْضِ وَلَا فِي السَّمَآءِ وَهُوَ السَّمِيْعُ الْعَلِيْمُ",
+      "ur": "صبح و شام 3 مرتبہ پڑھیں: اللہ کے نام کے ساتھ جس کے نام کی برکت سے زمین و آسمان کی کوئی چیز نقصان نہیں پہنچا سکتی، اور وہ خوب سننے والا سب کچھ جاننے والا ہے۔",
+      "roman": "Subah o shaam 3 martaba parhein: Bismillahil-ladhi la yadurru ma'asmihi shai'un fil-ardi wa la fis-sama'i wa Huwas-Samee'ul-'Aleem.",
+      "en": "Recite 3 times morning & evening: In the name of Allah, with whose name nothing on earth or in heaven can cause harm, and He is the All-Hearing, All-Knowing.",
+      "image": "",
+      "link": "",
+      "linkText": ""
+    }
+  ],
+  "storeProducts": [
+    {
+      "id": "p1",
+      "title": "Pack of 10 Plain Inner Hijab Caps (Multi-Color)",
+      "category": "Modest Wear",
+      "price": "Rs. 879",
+      "icon": "🧕",
+      "image": "products/p1.jpg",
+      "link": "https://s.daraz.pk/s.2jQOv?cc"
+    },
+    {
+      "id": "p2",
+      "title": "Muslim Under Scarf Hijab & Islamic Neck Cover Cap",
+      "category": "Modest Wear",
+      "price": "Rs. 280",
+      "icon": "🧕",
+      "image": "products/p2.jpg",
+      "link": "https://s.daraz.pk/s.2jQNo?cc"
+    },
+    {
+      "id": "p3",
+      "title": "Zero® Gravity Wireless ENC Bluetooth 5.3 Earbuds",
+      "category": "Electronics",
+      "price": "Rs. 2,995",
+      "icon": "🎧",
+      "image": "products/p3.jpg",
+      "link": "https://s.daraz.pk/s.2jQJk?cc"
+    },
+    {
+      "id": "p4",
+      "title": "Jenpharm Anagrow Hair Growth Foamy Serum (50ml)",
+      "category": "Personal Care",
+      "price": "Rs. 1,438",
+      "icon": "🧴",
+      "image": "products/p4.jpg",
+      "link": "https://s.daraz.pk/s.2jQII?cc"
+    }
+  ],
+  "promoBanners": [
+    {
+      "badge": "🤲 Store",
+      "text": "Sadqah Jariyah Store: Islamic Essentials on Daraz →",
+      "action": "store"
+    },
+    {
+      "badge": "✨ HSN Apps",
+      "text": "Try HSN AI Prompts — Viral 3D & Video Prompts →",
+      "action": "more-apps"
+    },
+    {
+      "badge": "📤 Share",
+      "text": "Share Nimaz Guide App & Earn Sadqah Jariyah →",
+      "action": "share"
+    }
+  ]
+}
