@@ -1,9 +1,12 @@
-name: Build Nimaz Guide APK
+lname: Build Nimaz Guide APK
 
 on:
   push:
     branches: [ main, master ]
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   build:
@@ -23,6 +26,12 @@ jobs:
             cp -rn _unpacked/* .
           fi
 
+      - name: Apply New Sajdah App Icon
+        run: |
+          mkdir -p _newicon
+          unzip -q NimazGuide-NewIcon.zip -d _newicon
+          cp -rf _newicon/mipmap-* app/src/main/res/
+
       - name: Fix Kotlin Dependency Conflict
         run: |
           python3 -c 'p="app/build.gradle.kts"; s=open(p).read().replace("dependencies {", "dependencies {\n    implementation(platform(\"org.jetbrains.kotlin:kotlin-bom:1.8.22\"))"); open(p,"w").write(s)'
@@ -39,9 +48,12 @@ jobs:
           chmod +x gradlew
           ./gradlew assembleDebug
 
-      - name: Upload Nimaz Guide APK
-        uses: actions/upload-artifact@v4
-        with:
-          name: NimazGuide-v1.0-APK
-          path: app/build/outputs/apk/debug/app-debug.apk
+      - name: Publish Direct APK to Releases
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cp app/build/outputs/apk/debug/app-debug.apk NimazGuide-v1.0.apk
+          gh release delete v1.0 -y --cleanup-tag || true
+          git push --delete origin v1.0 || true
+          gh release create v1.0 NimazGuide-v1.0.apk --title "Nimaz Guide v1.0" --notes "Updated with Sajdah & Rooh app icon"
           
